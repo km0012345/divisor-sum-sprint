@@ -161,7 +161,7 @@ def find_factor(n):
     if n.bit_length() > 40:
         # Cheap passes first: capped rho catches medium factors,
         # p-1 catches smooth p-1; hard semiprimes fall through.
-        g = _brent(n, 1, max_r=1024)
+        g = _brent(n, 1, max_r=512)
         if g is not None:
             return g
         g = _p_minus_1(n)
