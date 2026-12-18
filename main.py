@@ -219,7 +219,8 @@ def sigma(x):
                     n //= p
                     exponent += 1
                 factors[p] = exponent
-                if n == 1:
+                g //= p
+                if g == 1 or n == 1:
                     break
     if n > 1:
         _factor_remainder(n, factors)
